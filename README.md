@@ -1,20 +1,18 @@
-# Krushi Koyagura
+# Hi, I’m Krushi Koyagura
 
-I’m a computer science student at VBIT Hyderabad, specializing in AI and machine learning (Class of 2027). I build Python applications for backend systems, document search and computer vision.
+I’m a computer science student in Hyderabad, graduating in 2027. I use Python to build tools that help people track job applications, search documents and spot changes in satellite photos.
 
-[Connect on LinkedIn](https://www.linkedin.com/in/krushi-koyagura/)
+## What I’ve built
 
-## Selected projects
+- **[Job Application Tracker](https://github.com/callmeKrushi/job-application-tracker)** — Keep track of where you applied, who replied and which applications need a follow-up.
+- **[Satellite Vision](https://github.com/callmeKrushi/Siamese-U-net-Change-detection)** — Compare two satellite photos of the same place to see where buildings appeared or disappeared.
+- **[PayRecall](https://github.com/callmeKrushi/PayRecall)** — Help a business decide how to follow up on an unpaid invoice by checking what worked with that customer last time.
+- **Railway AI** — Find answers in scanned railway manuals. I also studied how a small scanning error, like reading a zero as the letter O, can lead to a wrong answer.
 
-- **[PayRecall](https://github.com/callmeKrushi/PayRecall)** uses past customer responses to recommend how to follow up on overdue invoices.
-- **[Satellite Vision](https://github.com/callmeKrushi/Siamese-U-net-Change-detection)** compares satellite images taken at different times to detect changes in buildings using a Siamese U-Net.
-- **Railway AI** explores how text recognition errors in scanned manuals affect document retrieval and answer quality.
-- **[Job Application Tracker](https://github.com/callmeKrushi/job-application-tracker)** lets users record, filter and update job applications from the command line using Python and SQLite.
+## Skills and education
 
-## Skills
-
-**Backend** · Python, FastAPI, SQL, SQLite, PostgreSQL  
-**AI & computer vision** · PyTorch, OpenCV, scikit-learn, LangChain  
-**Tools** · Git, pytest, Streamlit
-
+**Main tools** · Python, SQL, FastAPI, PyTorch, OpenCV, Git and pytest  
+**Degree** · B.Tech in Computer Science and Engineering (AI and Machine Learning), VBIT Hyderabad  
 **Certification** · ServiceNow Certified System Administrator
+
+[Connect with me on LinkedIn](https://www.linkedin.com/in/krushi-koyagura/)
