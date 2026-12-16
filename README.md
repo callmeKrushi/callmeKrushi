@@ -12,6 +12,8 @@ I build Python applications that solve practical problems across software develo
 
 [Projects](#featured-projects) · [Skills](#technical-skills) · [Education](#education--certification) · [LinkedIn](https://www.linkedin.com/in/krushi-koyagura/)
 
+**Interactive portfolio — hosting setup pending** · [Meet ELI](#eli-suit-lab)
+
 ## Contribution surveillance
 
 <img src="./web-protocol/contributions.svg" width="100%" alt="ELI monitors GitHub contributions in an animated web-swing, spider-sense and network sequence."/>
@@ -44,6 +46,12 @@ Compare satellite images of the same location to identify changes in buildings o
 | Backend | FastAPI |
 | AI & computer vision | PyTorch, OpenCV |
 | Development & testing | Git, pytest |
+
+## ELI suit lab
+
+<img src="./web-protocol/wardrobe.svg" width="100%" alt="ELI avatar forms: Null, Spider, Symbiote, Stark and Ghost"/>
+
+<sub>Avatar selection and cursor interactions are available on the interactive website once it is hosted.</sub>
 
 ## Education & certification
 
