@@ -1,18 +1,62 @@
-# Hi, I’m Krushi Koyagura
+<div align="center">
 
-I’m a computer science student in Hyderabad, graduating in 2027. I use Python to build tools that help people track job applications, search documents and spot changes in satellite photos.
+<img src="./web-protocol/hero.svg" width="100%" alt="Web Protocol — Krushi Koyagura, ELI online"/>
 
-## What I’ve built
+</div>
 
-- **[Job Application Tracker](https://github.com/callmeKrushi/job-application-tracker)** — Keep track of where you applied, who replied and which applications need a follow-up.
-- **[Satellite Vision](https://github.com/callmeKrushi/Siamese-U-net-Change-detection)** — Compare two satellite photos of the same place to see where buildings appeared or disappeared.
-- **[PayRecall](https://github.com/callmeKrushi/PayRecall)** — Help a business decide how to follow up on an unpaid invoice by checking what worked with that customer last time.
-- **Railway AI** — Find answers in scanned railway manuals. I also studied how a small scanning error, like reading a zero as the letter O, can lead to a wrong answer.
+# Hi, I'm Krushi Koyagura
 
-## Skills and education
+**B.Tech CSE (AI & ML) · Hyderabad · Class of 2027**
 
-**Main tools** · Python, SQL, FastAPI, PyTorch, OpenCV, Git and pytest  
-**Degree** · B.Tech in Computer Science and Engineering (AI and Machine Learning), VBIT Hyderabad  
-**Certification** · ServiceNow Certified System Administrator
+I build Python applications that solve practical problems across software development, document intelligence and computer vision.
 
-[Connect with me on LinkedIn](https://www.linkedin.com/in/krushi-koyagura/)
+[Projects](#featured-projects) · [Skills](#technical-skills) · [Education](#education--certification) · [LinkedIn](https://www.linkedin.com/in/krushi-koyagura/)
+
+## Contribution surveillance
+
+<img src="./web-protocol/contributions.svg" width="100%" alt="ELI monitors GitHub contributions in an animated web-swing, spider-sense and network sequence."/>
+
+<sub>Custom visualization of public GitHub contribution activity. The native contribution calendar remains below the README.</sub>
+
+<img src="./web-protocol/missions.svg" width="100%" alt="ELI: Let's explore the mission files."/>
+
+## Featured projects
+
+### [Job Application Tracker](https://github.com/callmeKrushi/job-application-tracker)
+Track job applications, responses and pending follow-ups.
+
+### [PayRecall](https://github.com/callmeKrushi/PayRecall)
+Help businesses decide how to follow up on unpaid invoices using what worked with a customer previously.
+
+### Railway AI
+Find answers in scanned railway manuals and study how OCR errors can affect answer accuracy.
+
+### [Satellite Vision](https://github.com/callmeKrushi/Siamese-U-net-Change-detection)
+Compare satellite images of the same location to identify changes in buildings over time.
+
+<img src="./web-protocol/skills.svg" width="100%" alt="ELI: Scanning the technology network."/>
+
+## Technical skills
+
+| Category | Technologies |
+| --- | --- |
+| Programming & data | Python, SQL |
+| Backend | FastAPI |
+| AI & computer vision | PyTorch, OpenCV |
+| Development & testing | Git, pytest |
+
+## Education & certification
+
+**Vignana Bharathi Institute of Technology, Hyderabad**  
+B.Tech — Computer Science and Engineering (Artificial Intelligence & Machine Learning)  
+Expected graduation: 2027
+
+**ServiceNow Certified System Administrator (CSA)**
+
+<img src="./web-protocol/finish.svg" width="100%" alt="ELI: Briefing complete. See you on the next mission."/>
+
+<div align="center">
+
+[Connect on LinkedIn](https://www.linkedin.com/in/krushi-koyagura/)
+
+</div>
