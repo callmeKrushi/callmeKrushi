@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./web-protocol/hero.svg" width="100%" alt="Web Protocol — Krushi Koyagura, ELI online"/>
+<img src="./web-protocol/hero-v3.svg" width="100%" alt="Web Protocol — Krushi Koyagura, ELI online"/>
 
 </div>
 
@@ -20,7 +20,7 @@ I build Python applications that solve practical problems across software develo
 
 <sub>Custom visualization of public GitHub contribution activity. The native contribution calendar remains below the README.</sub>
 
-<img src="./web-protocol/missions.svg" width="100%" alt="ELI: Let's explore the mission files."/>
+<img src="./web-protocol/missions-v3.svg" width="100%" alt="ELI: Let's explore the mission files."/>
 
 ## Featured projects
 
@@ -36,7 +36,7 @@ Find answers in scanned railway manuals and study how OCR errors can affect answ
 ### [Satellite Vision](https://github.com/callmeKrushi/Siamese-U-net-Change-detection)
 Compare satellite images of the same location to identify changes in buildings over time.
 
-<img src="./web-protocol/skills.svg" width="100%" alt="ELI: Scanning the technology network."/>
+<img src="./web-protocol/skills-v3.svg" width="100%" alt="ELI: Scanning the technology network."/>
 
 ## Technical skills
 
@@ -49,7 +49,7 @@ Compare satellite images of the same location to identify changes in buildings o
 
 ## ELI suit lab
 
-<img src="./web-protocol/wardrobe.svg" width="100%" alt="ELI avatar forms: Null, Spider, Symbiote, Stark and Ghost"/>
+<img src="./web-protocol/suit-lab-v3.svg" width="100%" alt="ELI avatar forms: Null, Spider, Symbiote, Stark and Ghost"/>
 
 <sub>Avatar selection and cursor interactions are available on the interactive website once it is hosted.</sub>
 
@@ -61,7 +61,7 @@ Expected graduation: 2027
 
 **ServiceNow Certified System Administrator (CSA)**
 
-<img src="./web-protocol/finish.svg" width="100%" alt="ELI: Briefing complete. See you on the next mission."/>
+<img src="./web-protocol/finish-v3.svg" width="100%" alt="ELI: Briefing complete. See you on the next mission."/>
 
 <div align="center">
 
