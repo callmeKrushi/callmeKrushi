@@ -1,26 +1,14 @@
-<div align="center">
+# Krushi Koyagura
 
-<img src="./web-protocol/hero-v3.svg" width="100%" alt="Web Protocol — Krushi Koyagura, ELI online"/>
+**B.Tech CSE (AI & ML) · Python Developer · Class of 2027**
 
-</div>
+Hyderabad, India · [LinkedIn](https://www.linkedin.com/in/krushi-koyagura/) · [Projects](#featured-projects) · [Skills](#technical-skills) · [Activity](#contribution-surveillance)
 
-# Hi, I'm Krushi Koyagura
+I build Python applications for practical software workflows, document intelligence and computer vision.
 
-**B.Tech CSE (AI & ML) · Hyderabad · Class of 2027**
+`Python` `SQL` `FastAPI` `PyTorch` `OpenCV` `Git` `pytest`
 
-I build Python applications that solve practical problems across software development, document intelligence and computer vision.
-
-[Projects](#featured-projects) · [Skills](#technical-skills) · [Education](#education--certification) · [LinkedIn](https://www.linkedin.com/in/krushi-koyagura/)
-
-**Interactive portfolio — hosting setup pending** · [Meet ELI](#eli-suit-lab)
-
-## Contribution surveillance
-
-<img src="./web-protocol/contributions.svg" width="100%" alt="ELI monitors GitHub contributions in an animated web-swing, spider-sense and network sequence."/>
-
-<sub>Custom visualization of public GitHub contribution activity. The native contribution calendar remains below the README.</sub>
-
-<img src="./web-protocol/missions-v3.svg" width="100%" alt="ELI: Let's explore the mission files."/>
+<img src="./web-protocol/night-patrol-v4.svg" width="100%" alt="Web Protocol: Spider-Man patrols a nighttime city while ELI watches from a rooftop."/>
 
 ## Featured projects
 
@@ -36,8 +24,6 @@ Find answers in scanned railway manuals and study how OCR errors can affect answ
 ### [Satellite Vision](https://github.com/callmeKrushi/Siamese-U-net-Change-detection)
 Compare satellite images of the same location to identify changes in buildings over time.
 
-<img src="./web-protocol/skills-v3.svg" width="100%" alt="ELI: Scanning the technology network."/>
-
 ## Technical skills
 
 | Category | Technologies |
@@ -47,12 +33,6 @@ Compare satellite images of the same location to identify changes in buildings o
 | AI & computer vision | PyTorch, OpenCV |
 | Development & testing | Git, pytest |
 
-## ELI suit lab
-
-<img src="./web-protocol/suit-lab-v3.svg" width="100%" alt="ELI avatar forms: Null, Spider, Symbiote, Stark and Ghost"/>
-
-<sub>Avatar selection and cursor interactions are available on the interactive website once it is hosted.</sub>
-
 ## Education & certification
 
 **Vignana Bharathi Institute of Technology, Hyderabad**  
@@ -61,10 +41,21 @@ Expected graduation: 2027
 
 **ServiceNow Certified System Administrator (CSA)**
 
-<img src="./web-protocol/finish-v3.svg" width="100%" alt="ELI: Briefing complete. See you on the next mission."/>
+## Contribution surveillance
 
-<div align="center">
+<img src="./web-protocol/contributions.svg" width="100%" alt="Animated contribution calendar: patrol, signal detection, Spider Sense and web deployment."/>
+
+<sub>Generated from GitHub contribution data and refreshed automatically.</sub>
+
+<details>
+<summary><b>Meet ELI · Five forms</b></summary>
+
+<img src="./web-protocol/suit-lab-v3.svg" width="100%" alt="ELI forms: Null, Spider, Symbiote, Stark and Ghost"/>
+
+ELI is my profile mascot and scripted guide in the interactive portfolio.
+
+</details>
+
+---
 
 [Connect on LinkedIn](https://www.linkedin.com/in/krushi-koyagura/)
-
-</div>
